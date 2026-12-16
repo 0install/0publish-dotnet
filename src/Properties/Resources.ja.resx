@@ -71,11 +71,11 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="FeedUnchanged" xml:space="preserve">
-    <value>フィードに変更はありません。書き込みを行っていません。</value>
+    <value>フィードに変更はありません。更新されていません。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="InvalidReleaseDate" xml:space="preserve">
-    <value>リリース日が不正です。{0} または '{1}' の形式を使用してください。</value>
+    <value>リリース日が無効です。{0} または '{1}' の形式を使用してください。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
@@ -96,7 +96,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddDigest" xml:space="preserve">
-    <value>アルゴリズム{ALG} を使用して、マニフェストのダイジェストを追加します。</value>
+    <value>{ALG} アルゴリズムを使用して、マニフェストのダイジェストを追加します。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddFrom" xml:space="preserve">
@@ -148,7 +148,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionManifestAlgorithm" xml:space="preserve">
-    <value>新しく追加されたアーカイブのマニフェストダイジェストには、{ALG} アルゴリズムを使用します。複数回指定可能です。</value>
+    <value>新しく追加されたアーカイブのマニフェストダイジェストには、アルゴリズム{ALG} を使用します。複数回指定可能です。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionRequires" xml:space="preserve">
@@ -176,11 +176,11 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetMain" xml:space="preserve">
-    <value>メインの実行ファイルを{EXEC} に設定してください。</value>
+    <value>メインの実行ファイルを `{EXEC}` に設定してください。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetReleased" xml:space="preserve">
-    <value>リリース日を `{DATE}` に設定します。形式は `YYYY-MM-DD` または `'today'` を使用してください。空欄のままにすると日付は削除されます。</value>
+    <value>リリース日を{DATE} に設定します。YYYY-MM-DD形式または「today」を使用してください。空欄のままにすると日付が削除されます。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetStability" xml:space="preserve">

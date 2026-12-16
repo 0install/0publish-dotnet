@@ -80,7 +80,7 @@
   </data>
   <data name="LicenseInfo" xml:space="preserve">
     <value>在法律允许的范围内，本程序不提供任何形式的保证。
-您可以根据 GNU 较宽松通用公共许可证的条款重新分发本程序的副本。</value>
+您可以根据 GNU 较少通用公共许可证的条款重新分发本程序的副本。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="MissingArguments" xml:space="preserve">
@@ -120,7 +120,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionArchiveUrl" xml:space="preserve">
-    <value>将一个可从{URL} 下载的归档文件添加到实现中。</value>
+    <value>将一个可从{URL} 下载的存档文件添加到实现中。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCatalog" xml:space="preserve">
@@ -132,7 +132,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionEdit" xml:space="preserve">
-    <value>使用由{EDITOR} 环境变量指定的文本编辑器编辑源文件。</value>
+    <value>使用{EDITOR} 环境变量指定的文本编辑器编辑源文件。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionGnuPGPassphrase" xml:space="preserve">
@@ -144,7 +144,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionKey" xml:space="preserve">
-    <value>用于签名的密钥（如果您拥有多个密钥，或者想要使用其他密钥重新签名）。</value>
+    <value>用于签名的密钥（如果您拥有多个密钥，或者希望使用其他密钥重新签名）。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionManifestAlgorithm" xml:space="preserve">
@@ -160,7 +160,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionSelectVersion" xml:space="preserve">
-    <value>对版本号为{VERSION} 的实现应用 --set-* 选项。</value>
+    <value>将 --set-* 选项应用于版本号为{VERSION} 的实现。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetArch" xml:space="preserve">

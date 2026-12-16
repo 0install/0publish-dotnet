@@ -79,12 +79,12 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
-    <value>Este programa se ofrece SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
+    <value>Este programa se proporciona SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
 Puedes redistribuir copias de este programa bajo los términos de la Licencia Pública General Reducida de GNU.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="MissingArguments" xml:space="preserve">
-    <value>Faltan argumentos. Intenta {0}</value>
+    <value>Faltan argumentos. Inténtalo de nuevo {0}</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="NoEditorFound" xml:space="preserve">
@@ -128,7 +128,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCreate" xml:space="preserve">
-    <value>Crea el archivo de fuentes si aún no existe, sin solicitar confirmación.</value>
+    <value>Crea el archivo de fuentes si aún no existe, sin pedir confirmación.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionEdit" xml:space="preserve">
@@ -176,7 +176,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetMain" xml:space="preserve">
-    <value>Establece el ejecutable principal en {EXEC}.</value>
+    <value>Configura el ejecutable principal como {EXEC}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetReleased" xml:space="preserve">

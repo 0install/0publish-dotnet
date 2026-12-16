@@ -71,7 +71,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="FeedUnchanged" xml:space="preserve">
-    <value>Il feed rimane invariato. Non si sta scrivendo.</value>
+    <value>Il feed è rimasto invariato. Non sto scrivendo.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="InvalidReleaseDate" xml:space="preserve">
@@ -164,7 +164,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetArch" xml:space="preserve">
-    <value>Impostare l'architettura su {ARCH} (nel formato os-cpu).</value>
+    <value>Imposta l'architettura su {ARCH} (nel formato os-cpu).</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetID" xml:space="preserve">
@@ -176,7 +176,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetMain" xml:space="preserve">
-    <value>Impostare l'eseguibile principale su {EXEC}.</value>
+    <value>Imposta come eseguibile principale il file {EXEC}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetReleased" xml:space="preserve">

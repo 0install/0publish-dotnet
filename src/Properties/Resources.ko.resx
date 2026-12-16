@@ -75,7 +75,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="InvalidReleaseDate" xml:space="preserve">
-    <value>출시일이 유효하지 않습니다. {0} 또는 '{1}' 형식을 사용하십시오.</value>
+    <value>출시 날짜가 유효하지 않습니다. {0} 또는 '{1}' 형식을 사용하십시오.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
@@ -108,7 +108,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddVersion" xml:space="preserve">
-    <value>버전 번호가 {VERSION} 인 새로운 구현을 추가합니다.</value>
+    <value>버전 번호 {VERSION} 인 새로운 구현을 추가합니다.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionArchiveExtract" xml:space="preserve">
@@ -124,7 +124,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCatalog" xml:space="preserve">
-    <value>지정된 모든 피드를 하나의 카탈로그로 통합합니다 {FILE}.</value>
+    <value>지정된 모든 피드를 하나의 카탈로그로 통합합니다. {FILE}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCreate" xml:space="preserve">
@@ -180,7 +180,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetReleased" xml:space="preserve">
-    <value>출시 날짜를 {DATE} 로 설정합니다. YYYY-MM-DD 형식이나 'today'를 사용하십시오. 날짜를 제거하려면 비워 두십시오.</value>
+    <value>{DATE} 로 출시일을 설정합니다. YYYY-MM-DD 형식이나 'today'를 사용하십시오. 날짜를 제거하려면 비워 두십시오.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetStability" xml:space="preserve">
@@ -200,7 +200,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVerbose" xml:space="preserve">
-    <value>더 자세한 출력을 표시합니다. 두 번 실행하면 더욱 자세한 출력을 볼 수 있습니다.</value>
+    <value>더 자세한 출력을 표시합니다. 더 자세한 출력을 보려면 이 명령을 두 번 실행하십시오.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVersion" xml:space="preserve">
