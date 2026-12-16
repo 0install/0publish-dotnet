@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="AskCreateFeed" xml:space="preserve">
-    <value>O ficheiro de alimentação «{0} » não existe. Deseja criá-lo?</value>
+    <value>O ficheiro de feed «{0} » não existe. Deseja criá-lo?</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="AskForPassphrase" xml:space="preserve">
@@ -144,7 +144,7 @@ Pode redistribuir cópias deste programa ao abrigo dos termos da Licença Públi
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionKey" xml:space="preserve">
-    <value>Chave a utilizar para assinar (caso tenha mais do que uma ou se pretender voltar a assinar com uma chave diferente).</value>
+    <value>Chave a utilizar para assinar (se tiver mais do que uma, ou se pretender voltar a assinar com uma chave diferente).</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionManifestAlgorithm" xml:space="preserve">

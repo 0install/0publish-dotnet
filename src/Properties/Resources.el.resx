@@ -75,7 +75,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="InvalidReleaseDate" xml:space="preserve">
-    <value>Μη έγκυρη ημερομηνία έκδοσης. Χρησιμοποιήστε τη μορφή {0} ή '{1}'.</value>
+    <value>Μη έγκυρη ημερομηνία κυκλοφορίας. Χρησιμοποιήστε τη μορφή {0} ή '{1}'.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
@@ -96,7 +96,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionAddDigest" xml:space="preserve">
-    <value>Προσθέστε επιπλέον συνοπτικά αρχεία manifest χρησιμοποιώντας τον αλγόριθμο {ALG}.</value>
+    <value>Προσθέστε επιπλέον αθροίσματα manifest χρησιμοποιώντας τον αλγόριθμο {ALG}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddFrom" xml:space="preserve">
@@ -128,7 +128,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionCreate" xml:space="preserve">
-    <value>Δημιουργεί το αρχείο τροφοδοσίας, εάν δεν υπάρχει ακόμη, χωρίς να ζητήσει επιβεβαίωση.</value>
+    <value>Δημιουργήστε το αρχείο τροφοδοσίας, εάν δεν υπάρχει ακόμη, χωρίς να ζητηθεί επιβεβαίωση.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionEdit" xml:space="preserve">
@@ -172,7 +172,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetInterfaceUri" xml:space="preserve">
-    <value>Ορίστε την επίσημη πηγή τροφοδοσίας {URI}.</value>
+    <value>Ορίστε την επίσημη πηγή {URI}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetMain" xml:space="preserve">
