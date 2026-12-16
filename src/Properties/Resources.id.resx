@@ -92,11 +92,11 @@ Anda dapat menyebarluaskan salinan program ini di bawah persyaratan GNU Lesser G
     <comment>Automatically translated.</comment>
   </data>
   <data name="NoFeedFilesFound" xml:space="preserve">
-    <value>Tidak dapat menemukan file feed yang cocok.</value>
+    <value>Tidak dapat menemukan file feed yang sesuai.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddDigest" xml:space="preserve">
-    <value>Tambahkan ringkasan manifes tambahan menggunakan algoritma {ALG}.</value>
+    <value>Tambahkan ringkasan manifest tambahan menggunakan algoritma {ALG}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddFrom" xml:space="preserve">
@@ -104,7 +104,7 @@ Anda dapat menyebarluaskan salinan program ini di bawah persyaratan GNU Lesser G
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddMissing" xml:space="preserve">
-    <value>Mengunduh arsip yang hilang, menghitung ringkasan manifes, dll.</value>
+    <value>Mengunduh arsip yang hilang, menghitung ringkasan manifes, dan sebagainya.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddVersion" xml:space="preserve">
@@ -128,11 +128,11 @@ Anda dapat menyebarluaskan salinan program ini di bawah persyaratan GNU Lesser G
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCreate" xml:space="preserve">
-    <value>Buat berkas feed jika belum ada, tanpa meminta konfirmasi.</value>
+    <value>Membuat berkas feed jika belum ada, tanpa meminta konfirmasi.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionEdit" xml:space="preserve">
-    <value>Edit feed tersebut menggunakan editor teks yang ditentukan oleh variabel lingkungan ` {EDITOR} `.</value>
+    <value>Mengedit feed menggunakan editor teks yang ditentukan oleh variabel lingkungan ` {EDITOR} `.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionGnuPGPassphrase" xml:space="preserve">
@@ -148,7 +148,7 @@ Anda dapat menyebarluaskan salinan program ini di bawah persyaratan GNU Lesser G
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionManifestAlgorithm" xml:space="preserve">
-    <value>Gunakan algoritma {ALG} untuk menghasilkan ringkasan manifes dari arsip yang baru ditambahkan. Dapat ditentukan beberapa kali.</value>
+    <value>Gunakan algoritma {ALG} untuk menghasilkan ringkasan manifes arsip yang baru ditambahkan. Dapat ditentukan beberapa kali.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionRequires" xml:space="preserve">

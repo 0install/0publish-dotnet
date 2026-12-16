@@ -88,7 +88,7 @@ Vous pouvez redistribuer des copies de ce programme suivant les termes de la “
     <comment>Manually overriden.</comment>
   </data>
   <data name="NoEditorFound" xml:space="preserve">
-    <value>Aucun éditeur de texte trouvé. Essayez de définir la variable d'environnement {0}.</value>
+    <value>Aucun éditeur de texte n'a été trouvé. Essayez de définir la variable d'environnement {0}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="NoFeedFilesFound" xml:space="preserve">
@@ -108,7 +108,7 @@ Vous pouvez redistribuer des copies de ce programme suivant les termes de la “
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddVersion" xml:space="preserve">
-    <value>Ajoutez une nouvelle implémentation avec le numéro de version {VERSION}.</value>
+    <value>Ajoutez une nouvelle implémentation portant le numéro de version {VERSION}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionArchiveExtract" xml:space="preserve">

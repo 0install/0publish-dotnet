@@ -112,7 +112,7 @@ Możesz rozpowszechniać kopie tego programu na warunkach określonych w licencj
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionArchiveExtract" xml:space="preserve">
-    <value>Należy korzystać wyłącznie z podkatalogu „ {DIR} ” znajdującego się w archiwum.</value>
+    <value>Należy korzystać wyłącznie z podkatalogu {DIR} znajdującego się w archiwum.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionArchiveFile" xml:space="preserve">
@@ -160,7 +160,7 @@ Możesz rozpowszechniać kopie tego programu na warunkach określonych w licencj
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSelectVersion" xml:space="preserve">
-    <value>Opcje --set-* należy zastosować do implementacji o numerze wersji {VERSION}.</value>
+    <value>Zastosuj opcje --set-* do implementacji o numerze wersji {VERSION}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetArch" xml:space="preserve">

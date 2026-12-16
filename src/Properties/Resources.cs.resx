@@ -144,7 +144,7 @@ Kopie tohoto programu můžete šířit v souladu s podmínkami licence GNU Less
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionKey" xml:space="preserve">
-    <value>Klíč, který se má použít k podepsání (pokud máte více klíčů nebo pokud chcete provést nové podepsání jiným klíčem).</value>
+    <value>Klíč, který se má použít k podepsání (pokud máte více klíčů nebo pokud chcete podepsat znovu jiným klíčem).</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionManifestAlgorithm" xml:space="preserve">
@@ -152,7 +152,7 @@ Kopie tohoto programu můžete šířit v souladu s podmínkami licence GNU Less
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionRequires" xml:space="preserve">
-    <value>Tuto volbu lze použít pouze ve spojení s příkazem {0}.</value>
+    <value>Tuto možnost lze použít pouze ve spojení s příkazem „ {0} “.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Options" xml:space="preserve">

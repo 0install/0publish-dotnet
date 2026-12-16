@@ -75,7 +75,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="InvalidReleaseDate" xml:space="preserve">
-    <value>Data de lansare este nevalidă. Utilizați formatul „ {0} ” sau „{1} ”.</value>
+    <value>Data lansării este invalidă. Utilizați formatul „ {0} ” sau „{1} ”.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
@@ -96,7 +96,7 @@ Puteți redistribui copii ale acestui program în conformitate cu termenii Licen
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddDigest" xml:space="preserve">
-    <value>Adăugați rezumate suplimentare ale manifestului utilizând algoritmul {ALG}.</value>
+    <value>Adăugați rezumate suplimentare ale manifestului folosind algoritmul {ALG}.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAddFrom" xml:space="preserve">
@@ -164,7 +164,7 @@ Puteți redistribui copii ale acestui program în conformitate cu termenii Licen
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetArch" xml:space="preserve">
-    <value>Setați arhitectura la „ {ARCH} ” (în formatul os-cpu).</value>
+    <value>Setați arhitectura la {ARCH} (în formatul os-cpu).</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionSetID" xml:space="preserve">
@@ -192,7 +192,7 @@ Puteți redistribui copii ale acestui program în conformitate cu termenii Licen
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionStable" xml:space="preserve">
-    <value>Marchează cea mai recentă implementare de testare ca fiind stabilă.</value>
+    <value>Marcați cea mai recentă implementare de testare ca fiind stabilă.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionUnsign" xml:space="preserve">
@@ -208,7 +208,7 @@ Puteți redistribui copii ale acestui program în conformitate cu termenii Licen
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionXmlSign" xml:space="preserve">
-    <value>Adăugați un bloc de semnătură XML. (Toate fluxurile la distanță trebuie să fie semnate.)</value>
+    <value>Adăugați un bloc de semnătură XML. (Toate fluxurile de date la distanță trebuie să fie semnate.)</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="SupportedValues" xml:space="preserve">
